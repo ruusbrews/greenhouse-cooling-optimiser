@@ -1,0 +1,39 @@
+======================================================================
+DESERT BLOOM - LSTM MODEL TRAINING REPORT
+======================================================================
+
+Training Date: 2025-10-04 07:05:05.990964
+
+Dataset Size: 19735 records
+Training Samples: 15768
+Test Samples: 3943
+
+Model Architecture:
+  - Type: LSTM (Long Short-Term Memory)
+  - Input: 24 hours lookback
+  - Features: 15
+  - Layers: LSTM(64) -> LSTM(32) -> Dense(16) -> Dense(1)
+
+Performance Metrics:
+  - MAE: 6.72% cooling intensity
+  - RMSE: 13.87%
+  - R² Score: 0.0321
+  - Avg Error: 6.72%
+  - Max Error: 89.92%
+
+Features Used:
+  1. external_temp
+  2. external_humidity
+  3. solar_radiation
+  4. wind_speed
+  5. internal_temp
+  6. internal_humidity
+  7. temp_difference
+  8. hour_sin
+  9. hour_cos
+  10. day_sin
+  11. day_cos
+  12. electricity_price
+  13. is_peak_price
+  14. temp_ma_6h
+  15. humidity_ma_6h
